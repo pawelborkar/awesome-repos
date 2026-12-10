@@ -518,6 +518,7 @@ _A curated list of GitHub repositories for learning programming and building sof
 | Repository | Description | License |
 | --- | --- | --- |
 | [Grokking System Design](https://github.com/Jeevan-kumar-Raj/Grokking-System-Design) | Systems design is the process of defining the architecture, modules, interfaces, and data for a system to satisfy specified requirements. Systems design could be seen as the application of systems theory to product development. | [GPL-3.0](https://github.com/Jeevan-kumar-Raj/Grokking-System-Design/blob/master/LICENSE) |
+| [Grokking System Design](https://github.com/design-gurus/grokking-system-design) | The free, open companion to the original Grokking the System Design Interview course by DesignGurus.io. | [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/legalcode) |
 | [System Design Interview](https://github.com/checkcheckzz/system-design-interview) | System design interview for IT companies | No License |
 | [System Design Primer](https://github.com/donnemartin/system-design-primer) | Learn how to design large-scale systems. Prep for the system design interview. Includes Anki flashcards. | [CC-BY-SA-4.0](https://github.com/donnemartin/system-design-primer/blob/master/LICENSE.txt) |
 | [System Design Resources](https://github.com/InterviewReady/system-design-resources) | These are the best resources for System Design on the Internet | [GPL-3.0](https://github.com/InterviewReady/system-design-resources/blob/main/LICENSE) |
