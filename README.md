@@ -130,6 +130,7 @@ _A curated list of GitHub repositories for learning programming and building sof
 | [LangChain](https://github.com/langchain-ai/langchain) | A framework for building applications powered by LLMs | [MIT](https://github.com/langchain-ai/langchain/blob/master/LICENSE) |
 | [LlamaIndex](https://github.com/run-llama/llama_index) | A framework for building LLM applications over your own data | [MIT](https://github.com/run-llama/llama_index/blob/main/LICENSE) |
 | [LiteLLM](https://github.com/BerriAI/litellm) | Python SDK and proxy server to call 100+ LLM APIs in the OpenAI format | [Custom](https://github.com/BerriAI/litellm/blob/main/LICENSE) |
+| [ai-panel](https://github.com/ai-dashboad/ai-panel) | MIT open-source self-hosted AI API gateway in Go (Kratos) + React: unified OpenAI & Anthropic endpoint for Claude Code, Cursor & SDKs, with key pooling, 429 failover, and per-key metering. | [MIT](https://github.com/ai-dashboad/ai-panel/blob/main/LICENSE) |
 | [Dify](https://github.com/langgenius/dify) | An open-source platform for developing LLM applications and agentic workflows | [Custom](https://github.com/langgenius/dify/blob/main/LICENSE) |
 | [ComfyUI](https://github.com/Comfy-Org/ComfyUI) | A powerful node-based GUI and backend for diffusion models | [GPL-3.0](https://github.com/Comfy-Org/ComfyUI/blob/master/LICENSE) |
 | [Whisper](https://github.com/openai/whisper) | Robust speech recognition via large-scale weak supervision | [MIT](https://github.com/openai/whisper/blob/main/LICENSE) |
