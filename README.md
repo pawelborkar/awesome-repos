@@ -139,6 +139,7 @@ _A curated list of GitHub repositories for learning programming and building sof
 | [Cline](https://github.com/cline/cline) | An autonomous coding agent that lives in your IDE | [Apache-2.0](https://github.com/cline/cline/blob/main/LICENSE) |
 | [Continue](https://github.com/continuedev/continue) | An open-source AI code assistant for your IDE | [Apache-2.0](https://github.com/continuedev/continue/blob/main/LICENSE) |
 | [Mem0](https://github.com/mem0ai/mem0) | A memory layer for AI agents and applications | [Apache-2.0](https://github.com/mem0ai/mem0/blob/main/LICENSE) |
+| [Chroma Audio MCP](https://github.com/haidood/chroma-audio-mcp) | Official Model Context Protocol (MCP) server for Chroma Audio: 38 native Win64 VST3/VST2 and Universal macOS AU/VST3 studio plugins | [MIT](https://github.com/haidood/chroma-audio-mcp/blob/main/LICENSE) |
 
 **[⬆ Back to Index](#index)**
 
