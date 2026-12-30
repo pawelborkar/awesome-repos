@@ -79,6 +79,7 @@ _A curated list of GitHub repositories for learning programming and building sof
 | [Awesome AI Agents](https://github.com/e2b-dev/awesome-ai-agents) | A list of AI autonomous agents | [CC-BY-NC-SA-4.0](https://github.com/e2b-dev/awesome-ai-agents/blob/main/LICENSE.md) |
 
 **[⬆ Back to Index](#index)**
+| [Alook](https://github.com/alookai/alook) | Open-source multiplayer AI team chat for teams, clients & local coding agents (Claude Code, Codex, OpenCode) — https://alook.ai | [Apache-2.0](https://github.com/alookai/alook/blob/main/LICENSE) |
 
 ### AI Learning
 
