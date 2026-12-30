@@ -122,6 +122,7 @@ _A curated list of GitHub repositories for learning programming and building sof
 
 | Repository | Description | License |
 | --- | --- | --- |
+| [NeoMundi Measurement MCP](https://github.com/neomundi-io/neomundi-measurement-mcp) | Access AI measurement from an agent or assistant through MCP: server and local plugin for the NeoMundi measurement API, with response-contract validation. | [MIT](https://github.com/neomundi-io/neomundi-measurement-mcp/blob/main/LICENSE) |
 | [Ollama](https://github.com/ollama/ollama) | Get up and running with large language models locally | [MIT](https://github.com/ollama/ollama/blob/main/LICENSE) |
 | [llama.cpp](https://github.com/ggml-org/llama.cpp) | LLM inference in C/C++ | [MIT](https://github.com/ggml-org/llama.cpp/blob/master/LICENSE) |
 | [Open WebUI](https://github.com/open-webui/open-webui) | User-friendly, self-hosted AI interface that works with Ollama and OpenAI-compatible APIs | [Custom](https://github.com/open-webui/open-webui/blob/main/LICENSE) |
