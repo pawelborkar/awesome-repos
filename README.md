@@ -387,6 +387,7 @@ _A curated list of GitHub repositories for learning programming and building sof
 | [lazygit](https://github.com/jesseduffield/lazygit) | A simple terminal UI for git commands | [MIT](https://github.com/jesseduffield/lazygit/blob/master/LICENSE) |
 | [tmux](https://github.com/tmux/tmux) | A terminal multiplexer | [ISC](https://github.com/tmux/tmux/blob/master/COPYING) |
 | [tldr pages](https://github.com/tldr-pages/tldr) | Collaborative, community-maintained cheatsheets for console commands | [CC-BY-4.0](https://github.com/tldr-pages/tldr/blob/main/LICENSE.md) |
+| [Amazon VAT Auditor](https://github.com/ldc861117/amazon-vat-auditor-site) | Amazon EU & UK Missing VAT Invoice Auditor (CWS v1.1.4) — § 14 UStG E-Rechnung & ZUGFeRD Preflight, Seller Follow-Up & Bulk PDF ZIP + 4-Sheet Excel Exporter | No License |
 
 **[⬆ Back to Index](#index)**
 
